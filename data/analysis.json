@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T08:32:10.736483+00:00",
-  "model": "baidu/ernie-5.5-flash-preview:free",
-  "analysis": "## 1. Overall health assessment\n\nThe repo is fundamentally healthy at the macro level \u2014 98.9% closure rate (4938/4990) and no aged showstoppers by label. However, the \"0 open showstoppers\" signal is misleading: multiple **PROD bugs blocking case filing/registration are currently open**, which are showstoppers by any functional definition. The real problem is not volume but triage accuracy and backlog rot (77% stale).\n\n## 2. Top 3 risks (immediate attention)\n\n1. **Production case filing/registration is broken and mislabeled as non-showstopper.** #6040 (unable to register cases), #6036 + #6037 (unable to file the case, KL tickets), #6053 (cross-advocate task leakage). Core litigant workflow is down in Kerala. The showstopper classification is wrong and is hiding this from leadership.\n\n2. **esIgn certificate hard deadline: 21 Dec (~",
+  "generated_at": "2026-12-07T09:25:39.326531+00:00",
+  "model": "particle-ai/particle-1:free",
+  "analysis": "## 1. Overall health assessment\n\nThe repo looks healthy at headline level \u2014 52 open vs 4,939 closed, zero open showstoppers \u2014 but that's mostly a legacy artifact: the *live* backlog is stagnant. 39 of 52 open issues (75%) haven't moved in 30+ days, with the tail running 200\u2013423 days old, and roughly two-thirds of open issues sit in \"Backlog\" or have no status at all. The team is actively working only the newest edge (4 In Progress, 3 Under Design, 5 Ready For Development), while the middle of the backlog quietly rots.\n\n## 2. Top 3 risks\n\n**Risk 1 \u2014 Live production filing failures aren't classified as showstoppers.**\nFour of the twelve newest issues are prod defects on case filing/registration: #604",
   "stale": false
 }
