@@ -1,7 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:57:46.536678+00:00",
-  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-  "analysis": "**Overall Health Assessment**  \nThe repository shows a strong historical closure rate (99.3%), but current open issue health is concerning: 55% of open issues are stale (30+ days inactive), the two top assignees carry 55% of the open workload (18/33 issues), and a 435-day-old tech debt item heads a backlog of 10+ issues aged 200\u2013400+ days. A fresh security showstopper (#6071) adds urgency.\n\n**Top 3 Risks**  \n1. **Security showstopper #6071** \u2014 DIGIT Core security fixes unapplied to forked services (user, accesscontrol, pg-service, idgen); 0-day age but severity/showstopper label demands immediate action.  \n2. **Work concentration / bus factor** \u2014 Two engineers (ashishbeehyv, Hemadri-Chinna) own 18 of 33 open issues; any absence stalls >50% of active work.  \n3. **Zombie backlog** \u2014 10+ issues aged 200\u2013435 days stuck in Backlog/No Status (e.g., #4795 DB cleanup, #5063 file store API, #5650 Kafka topics) signal no triage cadence and accumulating technical debt.\n\n**Actionable Recommendations**  \n- **This week**: Assign #6071 to a dedicated owner with a 48-hour mitigation plan; pair a second engineer for review.  \n- **This week**: Rebalance \u2014 move \u22655 issues off the top two assignees to others (sathyajith-pucar, anshumanth, manimaarans have capacity).  \n- **This sprint**: Run a 1-hour backlog grooming: close/wontfix items >180d in Backlog/No Status unless a concrete owner + target date is assigned.  \n- **Process**: Add a weekly \"stale issue sweep\" (GitHub Action or manual) that pings assignees on 14d inactivity; auto-close after 30d no response.  \n- **Process**: Require a status label (not \"No status\") on every open issue within 24h of creation; 8 issues currently lack one.\n\n**Positive Signals**  \n- Near-perfect historical closure rate (4,974/5,007) \u2014 team finishes work.  \n- Active pipeline: 3 In Progress, 6 Ready for Development, 1 In QA, 1 In Production.  \n",
-  "stale": true,
-  "stale_reason": "All models failed. Last error: object of type 'NoneType' has no len()"
+  "generated_at": "2026-12-21T06:51:04.159146+00:00",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "analysis": "**Overall health assessment**",
+  "stale": false
 }
