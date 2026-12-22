@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T06:51:04.159146+00:00",
-  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-  "analysis": "**Overall health assessment**",
+  "generated_at": "2026-12-22T07:19:55.280576+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "analysis": "**Overall Health Assessment**  \nThe repository shows excellent historical throughput (99.3% closure rate) and a trivially small open backlog (34 issues), but suffers from poor issue hygiene: 53% of open issues are stale, with non-critical items aging 400+ days in Backlog/no status. The team is executing well on new work but neglecting grooming and closure of old items.\n\n---\n\n**Top 3 Risks Requiring Immediate Attention**\n\n1. **Security showstopper #6071 (3d, no status)** \u2014 Applying DIGIT Core security fixes to forked auth/services (user, accesscontrol, pg-service, idgen). Zero movement since creation; a forked-service vulnerability is a production risk.\n\n2. **Stale issue accumulation (18/34 issues, 53%)** \u2014 Oldest non-showstopper is 438d (#4795 TechDebt). Backlog/no-status items rot without triage, inflating perceived workload and hiding true capacity.\n\n3. **Assignee concentration (ashishbeehyv: 10/34 open issues)** \u2014 Single engineer owns ~30% of open work. Bus factor = 1; any context switch or absence stalls a third of the pipeline.\n\n---\n\n**Actionable Recommendations**\n\n- **Today**: Assign a security owner for #6071, set a 48h triage deadline, and track as a sprint blocker until mitigated.\n- **This week**: Run a 30-min \"stale sweep\" \u2014 for each of the 18 stale issues: close (wontfix/duplicate), re-prioritize with a target sprint, or move to Done if already resolved. Bulk-close the 400+ day Backlog items (#4795, #4823, #4932, #5063, #5094, #5235, #5267, #5307, #5449) unless explicitly committed.\n- **Process**: Enforce \"no status \u2192 status within 48h\" on",
   "stale": false
 }
